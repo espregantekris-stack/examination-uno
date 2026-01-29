@@ -1,1 +1,8 @@
-@import 'tailwindcss';
+@import "tailwindcss";
+
+html,
+body {
+  background: radial-gradient(circle at top, #0f2a33 0%, #020617 60%);
+  color: white;
+  min-height: 100vh;
+}
